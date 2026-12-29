@@ -338,3 +338,4 @@ html[dir="rtl"] .drawer{transform:translateX(-112%)}
   html{scroll-behavior:auto}
 }
 @media print{.site-header,.float-wa,.sticky-bar,.cart-fab{display:none!important}body{padding-top:0}body::before,body::after{display:none!important}section{padding:30px 0}}
+.use-badge{display:inline-block;background:#1e4634;color:#fff;font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px;margin:4px 0 8px}

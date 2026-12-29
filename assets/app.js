@@ -354,7 +354,7 @@ var PRODUCTS = [
     "Massive Whait","Massive Whait",
     "Massive \u06a9\u06cc \u0627\u0635\u0644 \u0648\u0631\u0627\u0626\u0679\u06cc \u2014 \u06a9\u0627\u0679\u0646\u060c \u062f\u06a9\u0627\u0646 \u0645\u06cc\u06ba \u0645\u0648\u062c\u0648\u062f\u06d4 \u0642\u06cc\u0645\u062a \u0641\u06cc \u0633\u0648\u0679\u06d4",
     "Original Massive variety \u2014 cotton, in stock at the shop. Price per suit."),
-  P("pasha-silver-storm","cloth","cloth","Pasha",4500,"stock",8,
+  P("pasha-silver-storm","cloth","cloth","Pasha",8500,"stock",8,
     "Pasha silver storm","Pasha silver storm",
     "Pasha \u06a9\u06cc \u0627\u0635\u0644 \u0648\u0631\u0627\u0626\u0679\u06cc \u2014 \u06a9\u0627\u0679\u0646\u060c \u062f\u06a9\u0627\u0646 \u0645\u06cc\u06ba \u0645\u0648\u062c\u0648\u062f\u06d4 \u0642\u06cc\u0645\u062a \u0641\u06cc \u0633\u0648\u0679\u06d4",
     "Original Pasha variety \u2014 cotton, in stock at the shop. Price per suit."),
@@ -594,56 +594,7 @@ var PRODUCTS = [
     "Yahya White house","Yahya White house",
     "Yahya \u06a9\u06cc \u0627\u0635\u0644 \u0648\u0631\u0627\u0626\u0679\u06cc \u2014 \u06a9\u067e\u0691\u0627\u060c \u062f\u06a9\u0627\u0646 \u0645\u06cc\u06ba \u0645\u0648\u062c\u0648\u062f\u06d4 \u0642\u06cc\u0645\u062a \u0641\u06cc \u0633\u0648\u0679\u06d4",
     "Original Yahya variety \u2014 cloth, in stock at the shop. Price per suit."),
-  /* waistcoat catalogue */
-  P("wc-classic","waistcoat","waistcoat","RTH Designing",2500,"demo",3,
-    "کلاسک سادہ ویسٹ کوٹ","Classic Plain Waistcoat",
-    "قمیض پر صاف بیٹھنے والا سادہ ویسٹ کوٹ۔",
-    "Plain waistcoat that sits clean over the kameez."),
-  P("wc-jamawar","waistcoat","waistcoat","RTH Designing",3500,"demo",5,
-    "جاماوار ویسٹ کوٹ","Jamawar Waistcoat",
-    "جاماوار پیٹرن — شادی و ولیمے کے لیے پسندیدہ۔",
-    "Jamawar pattern — a favourite for weddings and walima."),
-  P("wc-velvet","waistcoat","waistcoat","RTH Designing",4000,"demo",13,
-    "مخمل ویسٹ کوٹ","Velvet Waistcoat",
-    "مخمل کی شان، سنہرے بٹن کے ساتھ بہترین جوڑ۔",
-    "Velvet richness, best paired with gold buttons."),
-  P("wc-embroidered","waistcoat","waistcoat","RTH Designing",4500,"demo",8,
-    "کڑھائی والا ویسٹ کوٹ","Embroidered Waistcoat",
-    "کالر و پٹی پر ہلکی کڑھائی — دلہا کے لیے خاص۔",
-    "Light collar and placket embroidery — made for the groom."),
-  P("wc-rawsilk","waistcoat","waistcoat","RTH Designing",3800,"demo",2,
-    "خام ریشم ویسٹ کوٹ","Raw Silk Waistcoat",
-    "خام ریشم کی چمک، کریم سوٹ کے ساتھ کلاسک جوڑ۔",
-    "Raw-silk sheen, a classic pairing with a cream suit."),
-  P("wc-groom","waistcoat","waistcoat","RTH Designing",5000,"demo",11,
-    "دلہا اسپیشل ویسٹ کوٹ","Groom Special Waistcoat",
-    "دلہا پیکیج کا حصہ۔",
-    "Part of the groom package."),
-  /* coat catalogue */
-  P("prince-coat","coat","coat","RTH Designing",6000,"demo",13,
-    "پرنس کوٹ","Prince Coat",
-    "بین کالر، شیروانی سے چھوٹا — ولیمے کے لیے موزوں۔",
-    "Band collar, shorter than a sherwani — right for walima."),
-  P("sherwani","coat","coat","RTH Designing",9000,"demo",5,
-    "شیروانی","Sherwani",
-    "گھٹنے تک لمبائی — بارات کے لیے۔",
-    "Knee-length for baraat."),
-  P("suit-2pc","coat","coat","RTH Designing",8000,"demo",0,
-    "ٹو پیس سوٹ (ویسٹرن)","Two-Piece Suit (Western)",
-    "نوچ یا پیک لیپل، ٹرائل کے ساتھ فٹنگ۔",
-    "Notch or peak lapel, fitted with a trial."),
-  P("suit-3pc","coat","coat","RTH Designing",11000,"demo",1,
-    "تھری پیس سوٹ","Three-Piece Suit",
-    "کوٹ + ویسٹ کوٹ + پینٹ — مکمل سیٹ۔",
-    "Coat + waistcoat + trouser — complete set."),
-  P("blazer","coat","coat","RTH Designing",6500,"demo",7,
-    "بلیزر","Blazer",
-    "قمیض یا شرٹ کے اوپر — دفتر و تقریب دونوں کے لیے۔",
-    "Over kameez or shirt — for office and occasions alike."),
-  P("long-coat","coat","coat","RTH Designing",7500,"demo",4,
-    "لانگ کوٹ (بنوں وول)","Long Coat (Bannu Wool)",
-    "بنوں وول میں سردیوں کا لانگ کوٹ، گرم و بھاری۔",
-    "Winter long coat in Bannu Wool — warm and substantial."),
+  /* waistcoat/coat: real stock via USE map below; demo removed */
   /* shalwar kameez */
   P("sk-ban","kameez","kameez","RTH Tailoring",2000,"demo",10,
     "شلوار قمیض — بین کالر","Shalwar Kameez — Ban Collar",
@@ -658,6 +609,21 @@ var PRODUCTS = [
     "سفید لٹھے کا سوٹ، فرنچ کف کے آپشن کے ساتھ۔",
     "White latha suit with a French-cuff option.")
 ];
+/* Waistcoat/coat fabric classes (owner correction 2026-12-29 + research):
+   ALL Pasha = waistcoat/coat. Bannu Wool = simple cloth, NOT waistcoat/coat.
+   A = waistcoat/coat fabric, B = suit + prince coat/waistcoat, B* = premium, confirm on WhatsApp */
+var USE = {};
+["pasha-poplain","pasha-silver-storm"].forEach(function(id){ USE[id]="owner"; });
+["shaffer-jacket-collection","shaffer-dandy-jacket","t-r-960","local-gola-wool","taiba-derry-silk","for-you-suiting-suiting"].forEach(function(id){ USE[id]="A"; });
+["ahmad-japani-toyubo","ahmad-janpanese-toyobo","taiba-toyoba-japan","apna-raza-jan-japan-boski","jan-japan-boski","ahmad-zaitoon-slub","ahmad-zaitoon-slub-2","apna-raza-picanto-slub","meer-signature-slub","hasan-tex-linen"].forEach(function(id){ USE[id]="B"; });
+["grace-royal-premium-blak","grace-royal-premium-white","grace-million","grace-golden-eagle","grace-twin-tower","grace-kurabo-kt-4000","grace-tipu-classic-latta","grace-gold-storm","grace-supreme","grace-burj-khalifa","grace-magistic","ahmad-itlian","ahmad-asli-sultani","ahmad-badsha","ahmad-pakeeza-black","ahmad-virsa","ahmad-shehansah","ahmad-gul-e-mehwish-4x4","ahmad-tiger-black","ahmad-american","ahmad-accord","ahmad-manpasand","apna-raza-elite-wear","apna-raza-greething-black","apna-raza-badar-wear","apna-raza-diamond-storm","taiba-italyan","taiba-brillient","taiba-dynamic","taiba-zayarat","taiba-eden-roben","taiba-silver-storm","zanin-waffle-plus","afaq-zafran-gola","badar-wear-apna-raza"].forEach(function(id){ USE[id]="B*"; });
+function useBadge(p){
+  var u = USE[p.id]; if(!u) return "";
+  var ur = LANG === "ur";
+  var label = ur ? "ویسٹ کوٹ / کوٹ کپڑا" : "Waistcoat / Coat fabric";
+  if(u === "B*") label += ur ? " — واٹس ایپ پر کنفرم کریں" : " — confirm on WhatsApp";
+  return '<div class="use-badge">'+label+'</div>';
+}
 /* product photos: copyright-free stock (Pexels free licence), one per item,
    inlined as WebP data URIs (760px, q75) so the export is a single file */
 var PHOTOS = {
@@ -888,7 +854,7 @@ function productCard(p){
   return '<article class="prod">'+
     '<button type="button" class="prod-visual" data-open="'+p.id+'" aria-label="'+t(p.name)+'">'+
       '<span class="price-tag">'+rs(p.price)+'</span>'+productPhoto(p)+colourChip(ci)+'</button>'+
-    '<div class="prod-body"><div class="prod-brand">'+p.brand+'</div>'+
+    '<div class="prod-body"><div class="prod-brand">'+p.brand+'</div>'+useBadge(p)+
     '<h3>'+t(p.name)+'</h3>'+
     '<div class="prod-dots" role="group" aria-label="'+(ur?"رنگ":"Colours")+'">'+dots+'</div>'+
     '<div class="prod-price"><b>'+rs(p.price)+'</b></div>'+
@@ -897,7 +863,9 @@ function productCard(p){
 }
 function filteredProducts(){
   var list = PRODUCTS.filter(function(p){
-    if(catState.cat !== "all" && p.cat !== catState.cat) return false;
+    if(catState.cat === "waistcoat" || catState.cat === "coat"){
+      if(p.cat !== catState.cat && !USE[p.id]) return false;
+    } else if(catState.cat !== "all" && p.cat !== catState.cat) return false;
     if(catState.brand !== "all" && p.brand.indexOf(catState.brand) !== 0) return false;
     if(catState.price === "u3500" && p.price >= 3500) return false;
     if(catState.price === "3500-6000" && (p.price < 3500 || p.price > 6000)) return false;
@@ -1086,7 +1054,7 @@ function homePage(){
     return '<a class="tile" href="'+x[0]+'"><img src="'+PHOTOS[x[1]]+'" alt="'+t(x[2])+'" loading="lazy">'+
       '<span class="tile-in"><h3>'+t(x[2])+'</h3></span></a>';
   }).join("");
-  var featured = ["bannu-wool-check-wala","wc-jamawar","prince-coat","sk-ban","grace-tipu-classic-latta","wc-velvet","suit-3pc","ahmad-shehanshah"]
+  var featured = ["pasha-silver-storm","shaffer-jacket-collection","bannu-wool-check-wala","sk-ban","grace-tipu-classic-latta","pasha-poplain","shaffer-dandy-jacket","ahmad-shehanshah"]
     .map(productById).filter(Boolean);
   return '<section style="padding-top:8px"><div class="wrap"><div class="tile-grid">'+tiles+'</div></div></section>'+
   gallerySection(true)+
@@ -1179,7 +1147,7 @@ function itemPage(){
         '<div class="colour-name"><i style="background:'+COLOURS[ci][1]+'"></i>'+t(COLOURS[ci][0])+'</div></div>'+
       '<div class="item-body">'+
         '<div class="prod-brand">'+p.brand+'</div>'+
-        '<h1>'+t(p.name)+'</h1>'+
+        '<h1>'+t(p.name)+'</h1>'+useBadge(p)+
         '<p class="item-desc">'+t(p.desc)+'</p>'+
         '<div class="item-price"><b>'+rs(unitPrice(p, detail.option))+'</b></div>'+
         '<span class="dlabel">'+(ur?"رنگ:":"Colour:")+' <b>'+t(COLOURS[ci][0])+'</b></span>'+
