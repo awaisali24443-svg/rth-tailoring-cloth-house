@@ -779,7 +779,7 @@ var PHOTOS = {
 "tile-kameez":"assets/photos/tile-kameez.svg"
 };
 function productPhoto(p, eager){
-  return '<img src="'+PHOTOS[p.id]+'" alt="'+p.name.en+'"'+(eager?'':' loading="lazy"')+'>';
+  return '<img src="'+PHOTOS[p.id]+'" alt="'+p.name.en+'" decoding="async"'+(eager?' fetchpriority="high"':' loading="lazy"')+'>';
 }
 function colourChip(ci){
   return '<span class="colour-chip"><i style="background:'+COLOURS[ci][1]+'"></i>'+t(COLOURS[ci][0])+'</span>';
@@ -1085,7 +1085,8 @@ function brandCard(b){
     '<div class="bname">'+b.name+'</div>'+
     '<div class="dots" aria-hidden="true">'+b.colors.map(function(c){return '<i style="background:'+c+'"></i>';}).join("")+'</div>'+
     '<div class="brand-meta"><b>'+items.length+'</b> '+(ur?"ورائٹیز":"varieties")+(range?' · '+range:'')+'</div>'+
-    '<div class="varieties">'+b.varieties.map(function(v){return '<span>'+v+'</span>';}).join("")+'</div></a>';
+    '<div class="varieties">'+b.varieties.slice(0,8).map(function(v){return '<span>'+v+'</span>';}).join("")+
+    (b.varieties.length>8?'<span class="more-chip">+'+(b.varieties.length-8)+' '+(ur?"اور":"more")+'</span>':'')+'</div></a>';
 }
 function brandsPage(){
   var ur = LANG === "ur";
