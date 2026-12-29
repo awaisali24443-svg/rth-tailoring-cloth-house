@@ -808,10 +808,6 @@ function renderNav(){
     return '<a href="'+n[0]+'">'+t(n[2])+'</a>';
   }).join("") + '<a class="btn btn-wa" href="'+WA+'" target="_blank" rel="noopener">WhatsApp · 0333 9810267</a>';
   $("langBtn").textContent = LANG === "ur" ? "English" : "اردو";
-  $("stickyBar").innerHTML =
-    '<a href="catalogue.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>'+(LANG==="ur"?"کیٹلاگ":"Catalogue")+'</a>'+
-    '<a class="sb-wa" href="'+WA+'" target="_blank" rel="noopener">'+waIcon+'WhatsApp</a>'+
-    '<a href="tel:+923339810267"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>'+(LANG==="ur"?"کال":"Call")+'</a>';
   $("foot").innerHTML =
     '<div class="foot"><div>'+
       '<a class="brand" href="index.html"><img class="brand-logo" src="'+LOGO+'" alt="R.T.H Tailoring Cloth House logo">'+
@@ -1054,7 +1050,7 @@ function homePage(){
     return '<a class="tile" href="'+x[0]+'"><img src="'+PHOTOS[x[1]]+'" alt="'+t(x[2])+'" loading="lazy">'+
       '<span class="tile-in"><h3>'+t(x[2])+'</h3></span></a>';
   }).join("");
-  var featured = ["pasha-silver-storm","shaffer-jacket-collection","bannu-wool-check-wala","sk-ban","grace-tipu-classic-latta","pasha-poplain","shaffer-dandy-jacket","ahmad-shehanshah"]
+  var featured = ["pasha-silver-storm","shaffer-jacket-collection","bannu-wool-check-wala","sk-ban","grace-tipu-classic-latta","pasha-poplain","shaffer-dandy-jacket","ahmad-shehansah"]
     .map(productById).filter(Boolean);
   return '<section style="padding-top:8px"><div class="wrap"><div class="tile-grid">'+tiles+'</div></div></section>'+
   gallerySection(true)+
@@ -1065,12 +1061,10 @@ function homePage(){
     '<div class="btn-row" style="margin-top:28px;justify-content:center">'+
       '<a class="btn" href="catalogue.html">'+(ur?"پورا کیٹلاگ دیکھیں":"See full catalogue")+'</a></div>'+
   '</div></section>'+
-  '<section style="background:rgba(255,255,255,.45)"><div class="wrap" style="text-align:center">'+
-    '<h2 class="sec-title">'+(ur?"برانڈز":"Brands")+'</h2>'+
-    '<div class="varieties" style="justify-content:center;margin:18px 0 24px">'+
-      BRANDS.map(function(b){ return '<a href="brand-'+brandSlug(b.name)+'.html" style="text-decoration:none"><span>'+b.name+'</span></a>'; }).join("")+
-    '</div>'+
-    '<a class="btn" href="brands.html">'+(ur?"تمام برانڈز دیکھیں":"See all brands")+'</a>'+
+  '<section style="background:rgba(255,255,255,.45)"><div class="wrap">'+
+    '<h2 class="sec-title">'+(ur?"تمام برانڈز":"All Brands")+'</h2>'+
+    '<p class="sec-sub">'+(ur?"برانڈ منتخب کریں — اس کی تمام ورائٹیز اور قیمتیں دیکھیں۔":"Pick a brand to see all its varieties and prices.")+'</p>'+
+    '<div class="brand-grid">'+BRANDS.map(brandCard).join("")+'</div>'+
   '</div></section>'+
   visitSection(true);
 }
@@ -1081,17 +1075,24 @@ function cataloguePage(){
     '<p class="sec-sub">'+(ur?"آئٹم منتخب کریں، پھر رنگ چنیں۔":"Pick an item, then choose its colour.")+'</p>'+
     catalogueHTML()+'</div></section>';
 }
+
+function brandCard(b){
+  var ur = LANG === "ur";
+  var items = PRODUCTS.filter(function(p){ return p.brand.indexOf(b.name) === 0; });
+  var prices = items.map(function(p){ return p.price; });
+  var range = prices.length ? rs(Math.min.apply(null,prices))+" – "+rs(Math.max.apply(null,prices)) : "";
+  return '<a class="brand-card" href="brand-'+brandSlug(b.name)+'.html">'+
+    '<div class="bname">'+b.name+'</div>'+
+    '<div class="dots" aria-hidden="true">'+b.colors.map(function(c){return '<i style="background:'+c+'"></i>';}).join("")+'</div>'+
+    '<div class="brand-meta"><b>'+items.length+'</b> '+(ur?"ورائٹیز":"varieties")+(range?' · '+range:'')+'</div>'+
+    '<div class="varieties">'+b.varieties.map(function(v){return '<span>'+v+'</span>';}).join("")+'</div></a>';
+}
 function brandsPage(){
   var ur = LANG === "ur";
   return '<section><div class="wrap">'+
     '<h2 class="sec-title">'+(ur?"برانڈز":"Brands")+'</h2>'+
     '<p class="sec-sub">'+(ur?"برانڈ منتخب کریں — ورائٹیز اور آئٹم دیکھیں۔ اسٹاک واٹس ایپ پر کنفرم ہوگا۔":"Pick a brand to see its varieties and items. Stock is confirmed on WhatsApp.")+'</p>'+
-    '<div class="brand-grid">'+BRANDS.map(function(b){
-      return '<a class="brand-card" href="brand-'+brandSlug(b.name)+'.html">'+
-        '<div class="bname">'+b.name+'</div>'+
-        '<div class="dots" aria-hidden="true">'+b.colors.map(function(c){return '<i style="background:'+c+'"></i>';}).join("")+'</div>'+
-        '<div class="varieties">'+b.varieties.map(function(v){return '<span>'+v+'</span>';}).join("")+'</div></a>';
-    }).join("")+'</div></div></section>';
+    '<div class="brand-grid">'+BRANDS.map(brandCard).join("")+'</div></div></section>';
 }
 function brandPage(slug){
   var ur = LANG === "ur";
@@ -1102,7 +1103,8 @@ function brandPage(slug){
     '<div class="breadcrumb"><a href="brands.html">'+(ur?"برانڈز":"Brands")+'</a><span>›</span><span>'+b.name+'</span></div>'+
     '<h2 class="sec-title" dir="ltr" style="text-align:start">'+b.name+'</h2>'+
     '<div class="dots" aria-hidden="true">'+b.colors.map(function(c){return '<i style="background:'+c+'"></i>';}).join("")+'</div>'+
-    '<div class="varieties" style="margin-bottom:30px">'+b.varieties.map(function(v){return '<span>'+v+'</span>';}).join("")+'</div>'+
+    '<div class="varieties" style="margin-bottom:14px">'+b.varieties.map(function(v){return '<span>'+v+'</span>';}).join("")+'</div>'+
+    '<p class="sec-sub" style="text-align:start"><b>'+items.length+'</b> '+(ur?"ورائٹیز — ہر ورائٹی کا اپنا صفحہ اور قیمت":"varieties — each with its own page and price")+'</p>'+
     (items.length
       ? '<div class="prod-grid">'+items.map(productCard).join("")+'</div>'
       : '<div class="empty-box"><p>'+(ur?"اس برانڈ کے آئٹم کے لیے واٹس ایپ پر پوچھیں۔":"Ask on WhatsApp for this brand's items.")+'</p>'+

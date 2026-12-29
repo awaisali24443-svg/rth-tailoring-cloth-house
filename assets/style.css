@@ -313,20 +313,8 @@ html[dir="rtl"] .drawer{transform:translateX(-112%)}
   display:grid;place-items:center;box-shadow:0 16px 36px rgba(0,0,0,.25);
   bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 .float-wa svg{width:30px;height:30px;fill:#fff}
-.sticky-bar{display:none}
 @media(max-width:700px){
-  .float-wa{display:none}
-  body{padding-bottom:calc(72px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
-  .cart-fab{bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));inset-inline-end:14px}
-  .sticky-bar{display:grid;grid-template-columns:1fr 1.25fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:105;
-    background:rgba(251,249,243,.94);border-top:1px solid var(--line);
-    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-  .sticky-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
-    min-height:62px;color:var(--ink);text-decoration:none;font-weight:800;font-size:.82rem}
-  .sticky-bar a svg{width:21px;height:21px}
-  .sticky-bar .sb-wa{background:var(--wa);color:#fff}
-  .sticky-bar .sb-wa svg{fill:#fff}
+  .cart-fab{bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));inset-inline-end:14px}
 }
 .toast{position:fixed;left:50%;bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
   transform:translate(-50%,20px);z-index:130;background:var(--ink);color:#fff;font-weight:800;
@@ -337,5 +325,7 @@ html[dir="rtl"] .drawer{transform:translateX(-112%)}
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
   html{scroll-behavior:auto}
 }
-@media print{.site-header,.float-wa,.sticky-bar,.cart-fab{display:none!important}body{padding-top:0}body::before,body::after{display:none!important}section{padding:30px 0}}
+@media print{.site-header,.float-wa,.cart-fab{display:none!important}body{padding-top:0}body::before,body::after{display:none!important}section{padding:30px 0}}
 .use-badge{display:inline-block;background:#1e4634;color:#fff;font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px;margin:4px 0 8px}
+
+.brand-meta{color:var(--muted);font-weight:700;margin:6px 0 10px}
