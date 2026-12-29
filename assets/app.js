@@ -17,9 +17,9 @@ document.documentElement.style.setProperty("--logo-img", 'url("' + LOGO + '")');
   Array.prototype.forEach.call(document.querySelectorAll("[data-logo]"),
     function(im){ im.src = LOGO; }); })();
 function siteBase(){
-  if(location.protocol === "http:" || location.protocol === "https:")
-    return location.href.split("#")[0].replace(/[^/]*$/,"");
-  return "";
+  /* Vercel is the primary domain: WhatsApp order links always point there,
+     even when the visitor is on the GitHub Pages copy */
+  return "https://rth-tailoring-cloth-house.vercel.app/";
 }
 function itemHash(id, colour, option, qty){
   return "item-" + id + ".html?c=" + colour + "&o=" + (option||0) + "&q=" + (qty||1);
@@ -571,7 +571,7 @@ function visitSection(compact){
         '<a class="btn" href="tel:+923339810267">'+(ur?"کال کریں":"Call")+'</a></div>'+
       '</div>'+
       '<div class="map-frame"><div><div class="pin" aria-hidden="true"><i></i></div>'+
-        '<h3 style="font-size:1.4rem">'+(ur?"مینا بازار، شبقدر":"Mina Bazar, Shabqadar")+'</h3>'+
+        '<h3 style="font-size:1.4rem">'+(ur?"مینا بازار، شبقدر":"Meena Bazaar, Shabqadar")+'</h3>'+
         '<div class="btn-row" style="justify-content:center;margin-top:18px">'+
         '<a class="btn btn-gold" href="https://maps.app.goo.gl/pnzwcioXiHbC5cSX6" target="_blank" rel="noopener">Google Maps ↗</a></div>'+
       '</div></div>'+
